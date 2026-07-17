@@ -1,0 +1,22 @@
+Entidad: Propuesta
+Campos principales:
+- id
+- titulo_propuesta
+- texto_completo
+- fecha_creacion
+- meta_firmas
+
+Propósito:
+Sirve para almacenar la información central de la iniciativa comunitaria, definiendo claramente qué se está solicitando a las autoridades y cuántas
+firmas se necesitan para que sea válida.
+
+Entidad: Firma
+Campos principales:
+- id
+- propuesta_id
+- nombre_firmante
+- fecha_firma
+
+Propósito:
+Sirve para registrar cada uno de los apoyos individuales que recibe una propuesta. Al conectarse mediante el campo 'propuesta_id', permite a la base
+de datos llevar el conteo exacto de cuántas personas respaldan una iniciativa específica.

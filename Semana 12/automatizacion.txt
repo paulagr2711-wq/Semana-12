@@ -1,0 +1,13 @@
+Automatización simple para la plataforma comunitaria usando n8n o Telegram:
+
+Evento que activa la automatización:
+La propuesta comunitaria alcanza el 100% de la meta de firmas requeridas en la base de datos.
+
+Mensaje que se envía a Telegram:
+¡Gran noticia, comunidad! La propuesta Mejora del parque local ha alcanzado su meta de firmas. El documento PDF ya fue generado automáticamente 
+y está listo para ser presentado ante las autoridades."
+
+Información que no debe enviarse por seguridad:
+No se debe enviar el listado con los nombres completos, teléfonos, direcciones, correos electrónicos ni números de identificación de las personas
+que firmaron. Toda esta información debe mantenerse estrictamente confidencial para proteger la privacidad e integridad de los vecinos frente al 
+escrutinio público.

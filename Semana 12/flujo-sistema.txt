@@ -1,0 +1,8 @@
+Flujo del sistema "Peticion en 3 Clics":
+
+1. Un lider vecinal ingresa a la plataforma y redacta una nueva propuesta para mejorar la seguridad o infraestructura del barrio.
+2. La propuesta se publica en el tablero principal y queda disponible para que todos los residentes la puedan leer.
+3. Los vecinos interesados revisan la propuesta y hacen clic en el boton "Firmar peticion" para registrar su respaldo de forma rapida.
+4. El sistema lleva un conteo automatico y transparente de todas las firmas digitales recolectadas en tiempo real.
+5. Al alcanzar la meta de firmas establecida, la plataforma autogenera un documento PDF formal que incluye el texto de la propuesta y el numero
+   total de apoyos, listo para ser entregado a la alcaldia.
